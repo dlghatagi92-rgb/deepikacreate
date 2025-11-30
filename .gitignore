@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+ENY/
+ENV/
+.idea/
+.vscode/
+.DS_Store
+*.egg-info/
+pip-wheel-metadata/
+.env
